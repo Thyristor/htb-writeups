@@ -10,6 +10,7 @@ Vengo de diez años de hardware y firmware, y me oriento a respuesta a incidente
 |---|---|---|---|---|
 | Meow | Starting Point (Tier 0) | Very Easy | Telnet con `root` sin contraseña | [writeups/Meow.md](writeups/Meow.md) |
 | Fawn | Starting Point (Tier 0) | Very Easy | FTP con acceso anónimo | [writeups/Fawn.md](writeups/Fawn.md) |
+| Brutus | Sherlocks (DFIR) | Very Easy | Fuerza bruta por SSH y persistencia con cuenta sudo | [writeups/Brutus.md](writeups/Brutus.md) |
 
 ## Evidencia
 
