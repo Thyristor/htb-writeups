@@ -1,12 +1,12 @@
 # Brutus · Hack The Box (Sherlock, DFIR)
 
 **Dificultad:** Very Easy · **Sistema:** Linux (servidor Confluence) · **Categoría:** Sherlock (análisis forense, contenido retirado)
-**Autor:** Javier Jiménez Pérez · **Fecha:** 4 de diciembre de 2026
+**Autor:** Javier JIPE · **Fecha:** 4 de diciembre de 2026
 **Incidente:** acceso por SSH mediante fuerza bruta contra `root`, creación de una cuenta con `sudo` para mantener el acceso y descarga de una herramienta de persistencia
 
 ---
 
-## 1. Resumen para no técnicos
+## 1. Resumen
 
 Brutus no es una máquina que se ataca: es la **investigación de una intrusión ya ocurrida**. Se parte de los registros de un servidor y hay que reconstruir qué hizo el atacante. Probó contraseñas contra el acceso remoto (SSH) hasta acertar la de la cuenta de administrador (`root`), creó una cuenta nueva con permisos de administrador para poder volver aunque le cerraran la primera, leyó el fichero donde se guardan las contraseñas cifradas y descargó una herramienta para dejar más accesos ocultos.
 
