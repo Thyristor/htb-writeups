@@ -1,12 +1,12 @@
 # Meow · Hack The Box (Starting Point, Tier 0)
 
 **Dificultad:** Very Easy · **Sistema:** Linux (Ubuntu 20.04) · **Categoría:** Starting Point (contenido publicable según las condiciones de HTB)
-**Autor:** Javier Jiménez Pérez · **Fecha de la sesión documentada:** 25 de octubre de 2026
+**Autor:** Javier JIPE · **Fecha de la sesión documentada:** 25 de octubre de 2026
 **Vulnerabilidad:** cuenta `root` sin contraseña accesible por Telnet (error de configuración)
 
 ---
 
-## 1. Resumen para no técnicos
+## 1. Resumen
 
 Meow es un servidor que deja entrar por un servicio muy antiguo de acceso remoto (Telnet) y que tiene la cuenta de administrador (`root`) **sin contraseña**. Basta con escribir `root` y pulsar Enter para tener control total del equipo.
 
