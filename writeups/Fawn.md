@@ -1,12 +1,12 @@
 # Fawn · Hack The Box (Starting Point, Tier 0)
 
 **Dificultad:** Very Easy · **Sistema:** Linux · **Categoría:** Starting Point (contenido publicable según las condiciones de HTB)
-**Autor:** Javier Jiménez Pérez · **Fecha:** 25-26 de octubre de 2026
+**Autor:** Javier JIPE · **Fecha:** 25-26 de octubre de 2026
 **Vulnerabilidad:** servidor FTP con acceso anónimo habilitado (error de configuración)
 
 ---
 
-## 1. Resumen para no técnicos
+## 1. Resumen
 
 Fawn es un servidor que ofrece un servicio antiguo de transferencia de ficheros (FTP). Su configuración permite entrar **sin cuenta ni contraseña**, identificándose simplemente como «anonymous» (anónimo). Cualquiera con acceso a la red del servidor puede listar los ficheros y descargarlos. En este caso había un único fichero, la «bandera» (*flag*) del ejercicio.
 
