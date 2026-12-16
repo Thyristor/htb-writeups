@@ -1,4 +1,4 @@
-# HTB Write-ups · Javier Jiménez Pérez
+# HTB Write-ups · Javier JIPE
 
 Documentación de máquinas de [Hack The Box](https://www.hackthebox.com/) resueltas como parte de mi portfolio de ciberseguridad. Cada write-up sigue el mismo esquema: **resumen para no técnicos → enumeración → explotación → impacto y riesgo → mitigación (antes/después)**.
 
